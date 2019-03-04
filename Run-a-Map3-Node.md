@@ -1,7 +1,7 @@
 The Map3 network supports various ways to deploy a Map3 Node. The Map3 node is well packaged as Docker image which you can run anywhere on the cloud, your PC at home or even a NAS node at your home!
 
 ## Cloud service provider
-Amazon Web Service: include content here. If too much content use another page 
+[Amazon Web Service](https://github.com/hyperion-hyn/wiki/wiki/Run-a-Map3-In-Amazon-Web-Service) 
 
 AliCloud:
 
