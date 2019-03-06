@@ -48,7 +48,7 @@
     * [South America (São Paulo)](https://sa-east-1.console.aws.amazon.com/cloudformation/home#/stacks/create/review?templateURL=https://s3-ap-southeast-1.amazonaws.com/hyn.static/cloud-formation/map3-edge-node-cloud-formation.json&stackName=map3-edge-node-cf&param_InstanceType=t2.micro)
 * Specify Details. Fill in Stack name, select default InstanceType t2.micro, and choose the keyname you used when creating key pair in the dropdown menu
     
-    **Users are recommend to choose ‘t2.micro’, which is a free usage tier.**Per month, the AWS free usage tier covers: 750-hour usage and 15GB of bandwidth out aggregated across all AWS services. (Please check [AWS official websites](https://aws.amazon.com/ec2/instance-types/) for more details about **Free Usage Tier**). **When all information filled, click “Create” button to start creating the edge node.**
+    **Users are recommend to choose **‘t2.micro’, which is a free usage tier.**Per month, the AWS free usage tier covers: 750-hour usage and 15GB of bandwidth out aggregated across all AWS services. (Please check [AWS official websites](https://aws.amazon.com/ec2/instance-types/) for more details about **Free Usage Tier**). **When all information filled, click “Create” button to start creating the edge node.**
     ![](https://cdn-images-1.medium.com/max/1600/1*uqeOBPmQs2stSd-wZivOkg.png)
 * You have now created an edge node. Wait **2–3 minutes** for the system to confirm.
     ![](https://cdn-images-1.medium.com/max/1600/1*Y-6rlhXoublU1x38hNSKeQ.png)
