@@ -38,7 +38,7 @@ Vector tiles can be displayed in OpenLayers using the [ol-mapbox-style](https://
 <!DOCTYPE html>
 <html>
     <head>
-      <title>Klokantech Basic GL Style using ol-mapbox-style preview</title>
+      <title>Map3 OpenLayer using ol-mapbox-style preview</title>
       <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Open+Sans" />
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/openlayers/openlayers.github.io@master/en/v5.3.0/css/ol.css">
       <style>
