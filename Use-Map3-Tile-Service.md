@@ -69,7 +69,38 @@ Vector tiles can be displayed in OpenLayers using the [ol-mapbox-style](https://
 If you have map style, change url 'https://static.hyn.space/maptiles/hyn-common.json' to yours.
 
 ## Leaflet
+Leaflet can also load and render the vector tiles directly - with the help of the [mapbox-gl-leaflet](https://github.com/mapbox/mapbox-gl-leaflet) plugin.
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Map3 in Leaflet + Mapbox GL Leaflet</title>
+        <meta charset="utf-8" />
 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.0.3/dist/leaflet.css" />
+        <script src="https://unpkg.com/leaflet@1.0.3/dist/leaflet.js"></script>
+        <link href="https://api.tiles.mapbox.com/mapbox-gl-js/v0.35.1/mapbox-gl.css" rel='stylesheet' />
+        <script src="https://api.tiles.mapbox.com/mapbox-gl-js/v0.35.1/mapbox-gl.js"></script>
+        <script src="https://unpkg.com/mapbox-gl-leaflet@0.0.3/leaflet-mapbox-gl.js"></script>
+    </head>
+    <body style='margin:0'>
+        <div id="map" style="width: 100vw; height: 100vh; background: white"></div>
+
+        <script>
+            var map = L.map('map');
+            map.options.minZoom = 2;
+            var gl = L.mapboxGL({
+                style: 'https://static.hyn.space/maptiles/hyn-common.json',
+                accessToken: 'no-token'
+            }).addTo(map);
+            map.fitWorld();
+        </script>
+    </body>
+</html>
+```
+If you have map style, change url 'https://static.hyn.space/maptiles/hyn-common.json' to yours.
 
 ## Switch over from different sources
 In the early adoptions days, some users may be concerned about the service quality of map3 tiles - we implement a SDK with auto fail over detection to your original tile source to protect your service quality. For example, you can use tile.map3.network as primary tile source. If the SDK detecting a service not available code e.g. 503 then it switches over to a secondary tile source e.g. Mapbox tiles. 
