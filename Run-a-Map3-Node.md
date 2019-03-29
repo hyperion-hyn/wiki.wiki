@@ -3,7 +3,7 @@ The Map3 network supports various ways to deploy a Map3 Node. The Map3 node is w
 ## Cloud service provider
 [Amazon Web Service](https://github.com/hyperion-hyn/wiki/wiki/Run-a-Map3-In-Amazon-Web-Service) 
 
-AliCloud:
+[AliCloud](https://github.com/hyperion-hyn/wiki/wiki/Run-a-Map3-In-AliCould)
 
 ## Build and run locally
 Using this docker-compose command (link to another repository?)
