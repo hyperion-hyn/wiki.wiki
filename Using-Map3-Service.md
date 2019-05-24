@@ -37,7 +37,7 @@ Then replace the tile server address = https://tile.map3.network/hyn/vec/v1/{z}/
 
 ## Web SDK
 Optionally, you may consider using our SDK. We patch the mapbox-gl SDK with a fail-over feature.
-You can find the repository [here]{https://github.com/hyperion-hyn/mapbox_gl_failover}
+You can find the repository here (https://github.com/hyperion-hyn/mapbox_gl_failover)
 
 If you would like to use other SDKs e.g. OpenLayer, let us know at chenbin@hyn.space for technical support. And of course, you are welcome to write a patch for other SDKs and let us know the repository.
 
