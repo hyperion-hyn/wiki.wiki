@@ -15,8 +15,11 @@ If you wish to run on other cloud platforms, please write to chenbin@hyn.space f
 ### Running on a NAS
 Map3-Edge is ready to run on docker-supported NAS. It is straightforward as running a docker image on your NAS. If you need help on this, please write to chenbin@hyn.space for technical support. 
 
+### Other platforms
+If you want to deploy Map3-Edge on other platforms, we will be thrilled to talk to you about your ideas and provide technical support. Please talk to us at chenbin@hyn.space
+
 ##  Local dashboard
-View your node status at IP:3000... some screenshots here to indicate if it works normally
+Access your local test page and dashboard at http://PublicIP:3000. 
 
 ## Update Map3 Node
 Map3-Edge automatically checks if a remote update is available. 
