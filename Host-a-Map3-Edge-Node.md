@@ -1,14 +1,14 @@
 Thanks for joining the Map3 network! 
 
-The Map3-Edge node caches map data and redistribute to clients on-demand. Refer to our architecture section for more information. 
+The Map3-Edge node caches map data and redistribute to clients on-demand. Refer to our [architecture](https://github.com/hyperion-hyn/wiki/wiki/Map3-Architecture) section for more information. 
 
 Map3-Edge is designed to be platform-agnostic, e.g. on your home desktop computer, on a cloud service provider, on your NAS at home and in the near future your smartphone. Please read on to find the documentation for the corresponding platform.  
 
 ## Supported platform
 ### Running Map3-Edge on a cloud service provider
-[Amazon Web Service](https://github.com/hyperion-hyn/wiki/wiki/Run-a-Map3-In-Amazon-Web-Service) 
+[Amazon Web Service](https://github.com/hyperion-hyn/wiki/wiki/Map3-Edge-on-AWS) 
 
-[AliCloud](https://github.com/hyperion-hyn/wiki/wiki/Run-a-Map3-In-AliCould)
+[AliCloud](https://github.com/hyperion-hyn/wiki/wiki/Map3-Edge-on-AliCound)
 
 If you wish to run on other cloud platforms, please write to chenbin@hyn.space for technical support. 
 
