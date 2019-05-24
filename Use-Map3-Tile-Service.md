@@ -1,6 +1,13 @@
-Map3 now distributes OpenStreetMap data in mapbox tile format pbf (link). Tile data scheme follows the OpenMapTile scheme (link). It supports any map GIS stack with Mapbox pbf support. Examples include Mapbox GL, OpenLayer and Leaflet.
+# Using Map3 with API with popular SDKs.
+The easiest way to use the Map3 service is to replace two URLs (yes! simple as that). We recommend developers to try out API integration first.
 
-## Mapbox GL
+Basically,
+- Firstly replace the style schema URL = https://static.hyn.space/maptiles/see-it-all.json
+- Then replace the tile server address = https://tile.map3.network/hyn/vec/v1/opt/{z}/{x}/{y}.{ext}
+
+Below are examples of popular map rendering clients.
+
+### Mapbox GL
 [Mapbox GL JS]( https://docs.mapbox.com/mapbox-gl-js/api/) is a web mapping library based on WebGL. Using Mapbox GL JS for serving OpenMapTiles tileset is the most common use case.
 ```html
 <!DOCTYPE html>
@@ -31,7 +38,7 @@ Map3 now distributes OpenStreetMap data in mapbox tile format pbf (link). Tile d
 ```
 If you have map style, change url 'https://static.hyn.space/maptiles/hyn-common.json' to yours.
 
-## Open Layer
+### Open Layer
 Vector tiles can be displayed in OpenLayers using the [ol-mapbox-style](https://github.com/openlayers/ol-mapbox-style) plugin together with Map3. The [ol-mapbox-style](https://github.com/openlayers/ol-mapbox-style) converts the original Mapbox GL style specification into OpenLayers style functions. This extension enables you to design maps for vector tiles using the existing tools and then switch to a different renderer.
 
 ```html
@@ -68,7 +75,7 @@ Vector tiles can be displayed in OpenLayers using the [ol-mapbox-style](https://
 ```
 If you have map style, change url 'https://static.hyn.space/maptiles/hyn-common.json' to yours.
 
-## Leaflet
+### Leaflet
 Leaflet can also load and render the vector tiles directly - with the help of the [mapbox-gl-leaflet](https://github.com/mapbox/mapbox-gl-leaflet) plugin.
 ```html
 <!DOCTYPE html>
@@ -102,5 +109,12 @@ Leaflet can also load and render the vector tiles directly - with the help of th
 ```
 If you have map style, change url 'https://static.hyn.space/maptiles/hyn-common.json' to yours.
 
-## Switch over from different sources
-In the early adoptions days, some users may be concerned about the service quality of map3 tiles - we implement a SDK with auto fail over detection to your original tile source to protect your service quality. For example, you can use tile.map3.network as primary tile source. If the SDK detecting a service not available code e.g. 503 then it switches over to a secondary tile source e.g. Mapbox tiles. 
+# Map3 patched SDKs
+## Web SDK
+Optionally, you may consider using our SDK. We patch the mapbox-gl SDK with a fail-over feature.
+You can find the repository here (https://github.com/hyperion-hyn/mapbox_gl_failover)
+
+If you would like to use other SDKs e.g. OpenLayer, let us know at chenbin@hyn.space for technical support. And of course, you are welcome to write a patch for other SDKs and let us know the repository.
+
+## Mobile SDK
+We have a beta Mobile SDK with fail-over and quality test. Let us know if you would like to try it. 
