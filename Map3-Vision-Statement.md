@@ -9,7 +9,7 @@ OSM provides an online map tile service but with very limited usage bandwidth an
 - it can be very expensive over time with large volume use, while it is reasonable considering the server costs of the provider.
 - you are not allowed cache or redistribute the data for unlimited usages offline, while it is an important feature for some areas of the world.
 - there may be data censorship/privacy problems
-- in the worst case, you may not have access to the service one day for some reasons beyond control, i.e. a built-in systematic risk you can not counter. And make no mistake, [Google's ban on Huawei](https://www.standard.co.uk/tech/huawei-google-ban-android-phone-users-a4150376.html) may happen to your institution one day.
+- in the worst case, you may not have access to the service one day for some reasons beyond control, i.e. a built-in systematic risk you can not counter. And make no mistake, [Google's ban on Huawei](https://www.standard.co.uk/tech/huawei-google-ban-android-phone-users-a4150376.html) may happen to your institution one day. Please seriously imagine the dire situation where your users can not use maps and navigate their everyday life. 
 
 The calling here is clear - we need a **decentralized map service** that is impartial, secure and extremely robust that it is impractical to shut down just like the BitTorrent and the Bitcoin network. For that end, the service is expected to support p2p node open-participation, data integrity verification, censorship resistance, and other desirable distributed system features. Such a service is essential for achieving [Autonomy over Digital Location](https://medium.com/@isaacnotnewton/autonomy-over-digital-location-54235bde9c1f).  
 
@@ -20,4 +20,8 @@ We envision Map3 to be entirely built for and governed by the global Map3 commun
 Map3 is built on the advances of many technology domains including cryptographic protocols, networking optimization, and modern map technology stacks, etc. Please refer to our technical design white paper for more information. 
 
 ## One Free Map
+The word "Free" has two connotation:
+- first we aim to make the base map usage free of charge. OSM makes map data free and we will make map service free
+- it also means that we have the freedom to use decentralized and no-censorship map services. Not any single entity is the sole arbiter of how we use our maps and what the map is. 
 
+Map3 will make map service become a public utility. 
