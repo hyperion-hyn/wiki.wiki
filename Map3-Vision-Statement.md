@@ -20,7 +20,7 @@ We envision Map3 to be entirely built for and governed by the global Map3 commun
 Map3 is built on the advances of many technology domains including cryptographic protocols, networking optimization, and modern map technology stacks, etc. Please refer to our technical design white paper for more information. 
 
 ## One Free Map
-The word "Free" has two connotation:
+The word "Free" has two meanings:
 - first we aim to make the base map usage free of charge. OSM makes map data free and we will make map service free
 - it also means that we have the freedom to use decentralized and no-censorship map services. Not any single entity is the sole arbiter of how we use our maps and what the map is. 
 
