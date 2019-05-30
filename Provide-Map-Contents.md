@@ -1,0 +1,1 @@
+We have a pipeline to generate tiled map contents. However, the pipeline is not ready to use as a web service now. Contact us if you want to be a content provider. 
