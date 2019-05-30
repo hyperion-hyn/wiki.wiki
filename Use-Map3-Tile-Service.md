@@ -3,7 +3,7 @@ The easiest way to use the Map3 service is to replace two URLs (yes! simple as t
 
 Basically,
 - Firstly replace the style schema URL = https://static.hyn.space/maptiles/see-it-all.json
-- Then replace the tile server address = https://tile.map3.network/hyn/vec/v1/opt/{z}/{x}/{y}.{ext}
+- (If required) Then replace the tile server address = https://tile.map3.network/api/version/hyn/vec/{z}/{x}/{y}.{ext}
 
 Below are examples of popular map rendering clients.
 
@@ -28,7 +28,7 @@ Below are examples of popular map rendering clients.
         <script>
             var map = new mapboxgl.Map({
                 container: 'map', // container id
-                style: 'https://static.hyn.space/maptiles/hyn-common.json', // stylesheet location
+                style: 'https://static.hyn.space/maptiles/see-it-all.json', // stylesheet location
                 center: [-74.50, 40], // starting position [lng, lat]
                 zoom: 9 // starting zoom
             });
@@ -36,7 +36,7 @@ Below are examples of popular map rendering clients.
     </body>
 </html>
 ```
-If you have map style, change url 'https://static.hyn.space/maptiles/hyn-common.json' to yours.
+If you have map style, change url 'https://static.hyn.space/maptiles/see-it-all.json' to yours.
 
 ### Open Layer
 Vector tiles can be displayed in OpenLayers using the [ol-mapbox-style](https://github.com/openlayers/ol-mapbox-style) plugin together with Map3. The [ol-mapbox-style](https://github.com/openlayers/ol-mapbox-style) converts the original Mapbox GL style specification into OpenLayers style functions. This extension enables you to design maps for vector tiles using the existing tools and then switch to a different renderer.
@@ -66,14 +66,14 @@ Vector tiles can be displayed in OpenLayers using the [ol-mapbox-style](https://
       <script src="https://cdn.jsdelivr.net/gh/openlayers/openlayers.github.io@master/en/v5.3.0/build/ol.js"></script>
       <script src="https://unpkg.com/ol-mapbox-style@4.1.0/dist/olms.js"></script>
       <script>
-        olms('map', 'https://static.hyn.space/maptiles/hyn-common.json').then(function(map) {
+        olms('map', 'https://static.hyn.space/maptiles/see-it-all.json').then(function(map) {
           // do anything with the passed `ol.Map` instance here.
         });
     </script>
     </body>
 </html>
 ```
-If you have map style, change url 'https://static.hyn.space/maptiles/hyn-common.json' to yours.
+If you have map style, change url 'https://static.hyn.space/maptiles/see-it-all.json' to yours.
 
 ### Leaflet
 Leaflet can also load and render the vector tiles directly - with the help of the [mapbox-gl-leaflet](https://github.com/mapbox/mapbox-gl-leaflet) plugin.
@@ -99,7 +99,7 @@ Leaflet can also load and render the vector tiles directly - with the help of th
             var map = L.map('map');
             map.options.minZoom = 2;
             var gl = L.mapboxGL({
-                style: 'https://static.hyn.space/maptiles/hyn-common.json',
+                style: 'https://static.hyn.space/maptiles/see-it-all.json',
                 accessToken: 'no-token'
             }).addTo(map);
             map.fitWorld();
@@ -107,7 +107,7 @@ Leaflet can also load and render the vector tiles directly - with the help of th
     </body>
 </html>
 ```
-If you have map style, change url 'https://static.hyn.space/maptiles/hyn-common.json' to yours.
+If you have map style, change url 'https://static.hyn.space/maptiles/see-it-all.json' to yours.
 
 # Map3 patched SDKs
 ## Web SDK
