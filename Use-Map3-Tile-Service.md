@@ -3,7 +3,7 @@ The easiest way to use the Map3 service is to replace two URLs (yes! simple as t
 
 Basically,
 - Firstly replace the style schema URL = https://static.hyn.space/maptiles/hyn-see-it-all-en.json
-- (If required) Then replace the tile server address = https://tile.map3.network/api/version/hyn/vec/{z}/{x}/{y}.{ext}
+- (If required) Then replace the tile server address = https://tile.map3.network/api/v1/hyn/map3/1/1/1.pdf
 
 Below are examples of popular map rendering clients.
 
