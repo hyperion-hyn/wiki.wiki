@@ -19,7 +19,7 @@ Map3-Edge is ready to run on docker-supported NAS. It is straightforward as runn
 If you want to deploy Map3-Edge on other platforms, we will be thrilled to talk to you about your ideas and provide technical support. Please talk to us at chenbin@hyn.space
 
 ##  Local dashboard
-Access your local test page and dashboard at http://PublicIP:3000. 
+Access your local test page and dashboard at http://PublicIP:3000. The default login account and password are "admin". Please change it timely. 
 
 ## Update Map3 Node
-Map3-Edge automatically checks if a remote update is available. 
+Map3-Edge automatically checks for an update. 
