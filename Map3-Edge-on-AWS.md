@@ -30,8 +30,8 @@
     
 **Step2: Deploy Map3 edge node**
 * Click the following link to create new stack.
-    * [US East (Ohio)](https://us-east-1.console.aws.amazon.com/cloudformation/home#/stacks/create/review?templateURL=https://s3-ap-southeast-1.amazonaws.com/hyn.static/cloud-formation/map3-edge-node-cloud-formation.json&stackName=map3-edge-node-cf&param_InstanceType=t2.micro)
-    * [US East (N. Virginia)](https://us-east-2.console.aws.amazon.com/cloudformation/home#/stacks/create/review?templateURL=https://s3-ap-southeast-1.amazonaws.com/hyn.static/cloud-formation/map3-edge-node-cloud-formation.json&stackName=map3-edge-node-cf&param_InstanceType=t2.micro)
+    * [US East (Ohio)](https://us-east-2.console.aws.amazon.com/cloudformation/home#/stacks/create/review?templateURL=https://s3-ap-southeast-1.amazonaws.com/hyn.static/cloud-formation/map3-edge-node-cloud-formation.json&stackName=map3-edge-node-cf&param_InstanceType=t2.micro)
+    * [US East (N. Virginia)](https://us-east-1.console.aws.amazon.com/cloudformation/home#/stacks/create/review?templateURL=https://s3-ap-southeast-1.amazonaws.com/hyn.static/cloud-formation/map3-edge-node-cloud-formation.json&stackName=map3-edge-node-cf&param_InstanceType=t2.micro)
     * [US West (N. California)](https://us-west-1.console.aws.amazon.com/cloudformation/home#/stacks/create/review?templateURL=https://s3-ap-southeast-1.amazonaws.com/hyn.static/cloud-formation/map3-edge-node-cloud-formation.json&stackName=map3-edge-node-cf&param_InstanceType=t2.micro)
     * [US West (Oregon)](https://us-west-2.console.aws.amazon.com/cloudformation/home#/stacks/create/review?templateURL=https://s3-ap-southeast-1.amazonaws.com/hyn.static/cloud-formation/map3-edge-node-cloud-formation.json&stackName=map3-edge-node-cf&param_InstanceType=t2.micro)
     * [Asia Pacific (Mumbai)](https://ap-south-1.console.aws.amazon.com/cloudformation/home#/stacks/create/review?templateURL=https://s3-ap-southeast-1.amazonaws.com/hyn.static/cloud-formation/map3-edge-node-cloud-formation.json&stackName=map3-edge-node-cf&param_InstanceType=t2.micro)
