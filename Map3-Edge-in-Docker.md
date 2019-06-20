@@ -1,4 +1,4 @@
-We keep Docker images with recent snapshot builds from the `master` branch on DockerHub. `map3/edge` is a light weight version that operates only the minimal functionalities of a map3 edge node. `map3/edge-with-dashboard` starts additional grafana and influxdb locally to provide node operators visibility on their nodes. 
+We keep Docker images with recent snapshot builds from the `master` branch on DockerHub. `map3/edge` is a light weight version that operates only the minimal functionalities of a map3 edge node. `map3/edge-dashboard` starts additional grafana and influxdb locally to provide node operators visibility on their nodes. 
 
 To pull docker image, run the following command:
 ```bash
