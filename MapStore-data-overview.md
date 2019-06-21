@@ -14,6 +14,9 @@ Mapillary is a leading open mapping provider with global coverage of street-view
 
 URL: https://tile.map3.network/api/v0.1/mapillary/sequence_layer/1/1/1.mvt
 
+The Mapillary image layer is best used with MapillaryJS library to provide navigation features of image sequences.
+For more details please also refer to https://www.mapillary.com/developer/tiles-documentation
+
 ## Authenticated access layer
 These layers require a JWT token issued by the map provider to access the content
 
