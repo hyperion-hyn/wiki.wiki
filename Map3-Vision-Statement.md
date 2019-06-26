@@ -23,17 +23,3 @@ Map3 is built on the advances of many technology domains including cryptographic
 The word "Free" has two meanings:
 - first, we aim to make the base map usage free of charge. OSM makes map data free and we will make map service free
 - it also means that we have the freedom to use decentralized and no-censorship map services. Not any single entity is the sole arbiter of how we use our maps and what the map is. 
-
-
-An idea worth spreading - a quest for Digital Location Autonomy for everyone
-
-Maps are an essential component of our everyday life. Maps are very global and very local - empowering global people to know the nearby, their living and working places. However, maps are now highly centralized by a few large institutions which arbitrate what show on the map and who have the right to use them (demonstrated by the recent google map banning Huawei Phone users). It can become a dangerous tool to manipulate our understanding of our world, data censorship and user discrimination. 
-
-Many people agree that maps should be impartial and decentralized. OpenStreetMap (OSM) is a visionary project to build a wiki-like map of the world and it has achieved massive success over the last decade (over 5 million contributors, 1 billion community edits and 1 million projects using OSM as the base map). Example adoptions include Tesla, Wiki, Foursquare, and Snapchat. However, OSM is just halfway to Digital Location Autonomy for everyone, as the world needs not just open map data but also the services.
-
-Map3 aims to build a decentralized map for the world hosted and governed by global communities. Any device with internet connectivity can host a Map3 node and a global network of nodes can support global use of open map services that are impartial, censorship-resistant and ultra robust (impossible to shut down). We envision a future where people have equal rights to describe their environments on a wiki-like map and the rights to use the services without censorships. Map3 is now alive and supported by communities (100 nodes and growing).
-
-We sincerely hope to connect with global TED/TEDx communities to join the quest for Digital Location Autonomy. You can help spread the words, host map3 nodes, become our ambassadors or host local events for educational or communal purposes. We would be thrilled to work with all of you to make it happen. For more information, please refer to https://www.map3.network or contact map3@hyn.space for anything you need. Any feedback would be much appreciated. 
-
-Sincerely,
-Eric
