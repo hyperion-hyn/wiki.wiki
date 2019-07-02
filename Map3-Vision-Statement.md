@@ -1,4 +1,4 @@
-## Map3 is a quest for Autonomous Maps
+## Map3 is a quest for Digital Location Autonomy - a decentralized map for everyone
 
 OpenStreetMap (OSM) is a prime example of decentralizing the mapping landscape - everyone can edit a wiki-like map of the world, and amazingly over 5 million people have helped! With the collective effort of the global community, OSM has become an essential component of modern map ecosystem and all of us use it in some way, e.g. Snapchat integrates OSM based data. OSM also has a vibrant developer community and companies like Mapbox has made a valuable contribution to building tools and standards.
 
